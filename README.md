@@ -57,7 +57,7 @@ Not formalized: strictness and the remarks.
 
 ## 5. Authorship, AI disclosure, license
 
-- Ming-Chih Kao (Stanford University, GitHub @koolkao).
+- Ming-Chih Kao (GitHub @koolkao).
 - The proof, the Lean code, the scripts and this text were written by Claude Code agents (Anthropic) directed by the
   author. Fable (Anthropic) refereed the mathematics.
 - The author is responsible for the work.
