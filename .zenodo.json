@@ -1,0 +1,28 @@
+{
+  "title": "MathOverflow 479805: a ratio inequality for binomial distribution functions, with a Lean proof",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Kao, Ming-Chih",
+      "affiliation": "Stanford University"
+    }
+  ],
+  "description": "MathOverflow 479805 (M. Kiwi, 2024) asks whether, for X ~ Bin(n, p), Y ~ Bin(m, p) with n > m and every k in {1, ..., m-1}, (1/(m-k)) (F_Y(k) + F_Y(k+1)) / (F_Y(k-1) + F_Y(k)) >= (1/(n-k)) (F_X(k) + F_X(k+1)) / (F_X(k-1) + F_X(k)), where F_Z is the distribution function of Z. Answer: yes, strictly, for every 0 < p < 1: h(n) = (F_n(k) + F_n(k+1)) / ((n-k)(F_n(k-1) + F_n(k))) is strictly decreasing in n >= k+1. The proof writes the distribution functions as incomplete beta integrals, integrates by parts once, and reduces the claim to Cauchy-Schwarz and monotonicity for the moments of a positive measure on [0, 1]. The ingredients are standard; no proof of the inequality was found in print or online (not exhaustive). Machine-checked in Lean 4 / Mathlib (Lean v4.33.1; axioms propext, Classical.choice and Quot.sound only): the inequality (non-strict) for all 0 < p < 1, n > m, 1 <= k <= m-1, with an independent restatement from the question text. Not formalized: strictness and the remarks. Numerical and symbolic checks in Python are included. Preliminary version: the mathematics was refereed by Fable (Anthropic), verdict CORRECT; the Lean files are not yet refereed. The text, code and Lean proofs were written by Claude Code agents directed by the author, who is responsible for the work. The question is quoted from MathOverflow (CC BY-SA 4.0).",
+  "license": "Apache-2.0",
+  "keywords": [
+    "binomial distribution",
+    "distribution function",
+    "inequality",
+    "incomplete beta function",
+    "Lean 4",
+    "MathOverflow"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathoverflow.net/questions/479805",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
